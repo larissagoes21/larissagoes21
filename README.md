@@ -20,6 +20,12 @@ Por meio dos estudos e projetos práticos, venho aprendendo sobre redes de compu
  
 🌤 Esse é apenas o inicio da minha trajetória na Tecnologia. 
 
+## Certificações e Conquistas
+
+### Cisco Networking Academy
+
+[CCST Cybersecurity](https://www.credly.com/badges/b6419c72-36e0-48b9-bb66-3de2b4db9bb3/public_url)
+
  </div>
  
 
