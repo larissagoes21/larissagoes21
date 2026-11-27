@@ -24,8 +24,6 @@ Por meio dos estudos e projetos práticos, venho aprendendo sobre redes de compu
 
 **-Certificações e Conquistas:**
 
-align="left">
-
 <a
  href="https://www.credly.com/badges/b6419c72-36e0-48b9-bb66-3de2b4db9bb3/public_url">
   <img src="https://images.credly.com/size/110x110/images/fb647b84-b5ee-44fc-979f-24dd67bf6703/image.png" width="70">
