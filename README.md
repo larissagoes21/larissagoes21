@@ -22,7 +22,7 @@ Por meio dos estudos e projetos práticos, venho aprendendo sobre redes de compu
 
  </div>
 
-**Certificações e Conquistas**
+**-Certificações e Conquistas:**
 
 <a
  href="https://www.credly.com/badges/b6419c72-36e0-48b9-bb66-3de2b4db9bb3/public_url">
